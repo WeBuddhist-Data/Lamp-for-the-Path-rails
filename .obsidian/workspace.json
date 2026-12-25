@@ -197,12 +197,15 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "gemini-scribe:Gemini Scribe: Agent Mode": false,
-      "footnote-list:Open footnote list": false
+      "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
   "active": "15014ceefa497d3c",
   "lastOpenFiles": [
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM016669 16 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མེའི་འགྲེལ་པ་ཕུལ་བྱུང་དགྱེས་པའི་མཆོད་ས.doc",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM010661 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་འགྲེལ་པ། །.doc",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM009591 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་བཀའ་འགྲེལ།.doc",
@@ -210,10 +213,6 @@
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM001311 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་དཀའ་འགྲེལ་ཞེས་བྱ་བ།.doc",
     "0-INBOX/raw-data/Commentaries/རྒྱ་ཡིག",
     "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག/atiza-bodhipathapradIpa (GRETIL).txt",
-    "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག",
-    "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག/atisha-lamp-path-enlightenment (Lotsawa House).docx",
-    "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག",
-    "0-INBOX/raw-data/Commentaries/སི་པེན་ཡིག/atisha-lamp-path-enlightenment (Lotsawa House).docx",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
