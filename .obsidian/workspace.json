@@ -11,10 +11,17 @@
             "id": "d4f41a028d2d4af9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "conflict-files-obsidian-git"
             }
           }
         ]
@@ -194,8 +201,16 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "d4f41a028d2d4af9",
   "lastOpenFiles": [
+    "README.md",
+    "conflict-files-obsidian-git.md",
+    "1-SOURCES/Text/ལམ་སྒྲོན།.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ།.md",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM016669 16 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མེའི་འགྲེལ་པ་ཕུལ་བྱུང་དགྱེས་པའི་མཆོད་ས.doc",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM010661 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་འགྲེལ་པ། །.doc",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM009591 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་བཀའ་འགྲེལ།.doc",
@@ -206,7 +221,6 @@
     "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག",
     "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག/atisha-lamp-path-enlightenment (Lotsawa House).docx",
     "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག",
-    "0-INBOX/raw-data/Commentaries/སི་པེན་ཡིག/atisha-lamp-path-enlightenment (Lotsawa House).docx",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
@@ -224,13 +238,6 @@
     "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
     "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md",
-    "4-SYSTEM/Skills/commentary-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md"
   ]
 }
