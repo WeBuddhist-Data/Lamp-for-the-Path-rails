@@ -4,24 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "05fdc5a166156087",
+        "id": "1dee8e2b9be63690",
         "type": "tabs",
         "children": [
           {
-            "id": "d4f41a028d2d4af9",
+            "id": "27b954d2924a78c9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "aFile": "conflict-files-obsidian-git.md",
+                "bFile": "conflict-files-obsidian-git.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
+              "icon": "diff",
+              "title": "Diff: conflict-files-obsidian-git  (Working Tree)"
             }
           }
         ]
@@ -201,10 +198,10 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d4f41a028d2d4af9",
+  "active": "27b954d2924a78c9",
   "lastOpenFiles": [
-    "README.md",
     "conflict-files-obsidian-git.md",
+    "README.md",
     "1-SOURCES/Text/ལམ་སྒྲོན།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
