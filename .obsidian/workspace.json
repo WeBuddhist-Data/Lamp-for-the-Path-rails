@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ལམ་སྒྲོན_དཀའ་འགྲེལ_བོད_02.md",
+                "file": "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ་བོད་02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན_དཀའ་འགྲེལ_བོད_02"
+              "title": "ལམ་སྒྲོན་དཀའ་འགྲེལ་བོད་02"
             }
           }
         ]
@@ -203,11 +203,16 @@
   },
   "active": "eb493b846e0d6b49",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན_དཀའ་འགྲེལ_བོད_02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ་བོད་02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན་བོད་02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ་བོད་02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ་བོད་02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན་བོད་02.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན_རྣམ་བཤད་དགའ་སྟོན_བོད_02.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ་རྣམ་གསལ_བོད_02.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ_མར་གྱི་ཉིང་ཁུ_བོད_02.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ_མཆོད་སྤྲིན_བོད_02.md",
-    "1-SOURCES/Commentaries/ལམ་སྒྲོན_དཀའ་འགྲེལ_བོད_02.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -233,11 +238,6 @@
     "4-SYSTEM/Skills/property-creator/SKILL.md",
     "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
     "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md"
+    "4-SYSTEM/Skills/json-to-commentary/SKILL.md"
   ]
 }
