@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "8896e91e801fbab2",
+        "id": "ce684c6a50d91e87",
         "type": "tabs",
         "children": [
           {
-            "id": "d066ca5c15f520a5",
+            "id": "eb493b846e0d6b49",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Commentaries/ལམ་སྒྲོན_རྣམ་བཤད་དགའ་སྟོན_བོད_02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "ལམ་སྒྲོན_རྣམ་བཤད་དགའ་སྟོན_བོད_02"
             }
           }
         ]
@@ -197,11 +197,16 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "gemini-scribe:Gemini Scribe: Agent Mode": false
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "eb493b846e0d6b49",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ་རྣམ་གསལ_བོད_02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ_མར་གྱི་ཉིང་ཁུ_བོད_02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན_འགྲེལ་པ_མཆོད་སྤྲིན_བོད_02.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན_དཀའ་འགྲེལ_བོད_02.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -212,7 +217,6 @@
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM003688 02_byang chub lam gyi sgron ma'i 'grel pa snying por bsdus pa byang chub lam gyi snang ba rab tu gsal ba.rtf",
     "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM001311 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་དཀའ་འགྲེལ་ཞེས་བྱ་བ།.doc",
     "0-INBOX/raw-data/Commentaries/རྒྱ་ཡིག",
-    "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག/atiza-bodhipathapradIpa (GRETIL).txt",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
@@ -234,9 +238,6 @@
     "4-SYSTEM/Skills/glossary-combine/SKILL.md",
     "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
     "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md",
-    "4-SYSTEM/Skills/commentary-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/format-root-text/SKILL.md"
   ]
 }
