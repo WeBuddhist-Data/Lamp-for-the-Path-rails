@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
+                "file": "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།"
+              "title": "ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།-transcluded"
             }
           }
         ]
@@ -203,22 +203,31 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/temp/TOC-chotrin/scan3.txt",
-    "0-INBOX/temp/TOC-chotrin/win.pl",
-    "0-INBOX/temp/TOC-chotrin/scan2.txt",
-    "0-INBOX/temp/TOC-chotrin/scan2.pl",
-    "0-INBOX/temp/TOC-chotrin/hits.txt",
-    "0-INBOX/temp/TOC-chotrin/segs.txt",
+    "0-INBOX/temp/TOC-kagrel/hits.txt",
+    "0-INBOX/temp/TOC-kagrel/scan2.txt",
+    "0-INBOX/temp/TOC-kagrel/segs.txt",
+    "0-INBOX/temp/TOC-kagrel/split.pl",
+    "0-INBOX/temp/TOC-kagrel/win.pl",
+    "0-INBOX/temp/TOC-kagrel/scan2.pl",
+    "0-INBOX/temp/TOC-kagrel/snapshot.md",
+    "0-INBOX/temp/TOC-kagrel",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། TOC Tree.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། transclusion notes.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། transclusion notes.md.tmp.9140.b300701be360",
+    "0-INBOX/temp/TX-chotrin/chk.pl",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན། དུམ་བུ། མཆོད་སྤྲིན།.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།-transcluded.md",
+    "0-INBOX/temp/TX-chotrin/build.pl",
+    "0-INBOX/temp/TX-chotrin/mk.pl",
+    "0-INBOX/temp/TX-chotrin/root-snapshot.md",
+    "0-INBOX/temp/TX-chotrin/comm-snapshot.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། TOC notes.md",
     "0-INBOX/temp/TOC-chotrin/snapshot.md",
-    "0-INBOX/temp/TOC-chotrin",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།-transcluded.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། TOC Tree.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། transclusion notes.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན། དུམ་བུ། མར་གྱི་ཉིང་ཁུ།.md",
-    "0-INBOX/temp/TX-marnying/ceHZYkAp",
-    "0-INBOX/temp/TX-marnying/build.pl",
-    "0-INBOX/temp/TX-marnying/mk.pl",
-    "0-INBOX/temp/TX-marnying/quotes.txt",
     "0-INBOX/temp/TX-marnying/root-snapshot.md",
     "0-INBOX/temp/TX-marnying/comm-snapshot.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
@@ -229,15 +238,6 @@
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན། དུམ་བུ། རྣམ་གསལ།.md",
     "0-INBOX/temp/TX-namsal/root-snapshot.md",
     "0-INBOX/temp/TX-namsal/comm-snapshot.md",
-    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC Tree.md",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded.md",
-    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC notes.md",
-    "0-INBOX/temp/TOC-namsal/snapshot.md",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC Tree.md",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། transclusion notes.md",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན། དུམ་བུ།.md",
-    "0-INBOX/temp/TX-gaton/root-snapshot.md",
-    "0-INBOX/temp/TX-gaton/comm-snapshot.md",
-    "1-SOURCES/Text/ལམ་སྒྲོན།.md"
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC Tree.md"
   ]
 }
