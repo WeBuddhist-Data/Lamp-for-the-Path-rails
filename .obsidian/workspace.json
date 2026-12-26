@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ལམ་སྒྲོན།.md",
+                "file": "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན།"
+              "title": "ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 337.841251373291
+    "width": 247.39184951782227
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -185,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,24 +204,32 @@
   },
   "active": "27b954d2924a78c9",
   "lastOpenFiles": [
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC Tree.md",
+    "0-INBOX/temp/TX-gaton/rceRs3Gn",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། transclusion notes.md",
+    "0-INBOX/temp/TX-gaton/notes.pl",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན། དུམ་བུ།.md",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded.md",
+    "0-INBOX/temp/TX-gaton/build.pl",
+    "0-INBOX/temp/TX-gaton/show.pl",
+    "0-INBOX/temp/TX-gaton/quotes.txt",
+    "0-INBOX/temp/TX-gaton/find.pl",
+    "0-INBOX/temp/TX-gaton/lib.pl",
+    "0-INBOX/temp/TX-gaton/root-snapshot.md",
+    "0-INBOX/temp/TX-gaton/comm-snapshot.md",
+    "0-INBOX/temp/TX-gaton",
+    "1-SOURCES/Text/ལམ་སྒྲོན།.md",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC notes.md",
+    "0-INBOX/temp/TOC-gaton/notes.pl",
+    "0-INBOX/temp/TOC-gaton/Iz9rrwzr",
+    "0-INBOX/temp/TOC-gaton/snapshot.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "conflict-files-obsidian-git.md",
     "README.md",
-    "1-SOURCES/Text/ལམ་སྒྲོན།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ།.md",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM016669 16 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མེའི་འགྲེལ་པ་ཕུལ་བྱུང་དགྱེས་པའི་མཆོད་ས.doc",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM010661 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་འགྲེལ་པ། །.doc",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM009591 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་བཀའ་འགྲེལ།.doc",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM003688 02_byang chub lam gyi sgron ma'i 'grel pa snying por bsdus pa byang chub lam gyi snang ba rab tu gsal ba.rtf",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/LM001311 བྱང་ཆུབ་ལམ་གྱི་སྒྲོན་མའི་དཀའ་འགྲེལ་ཞེས་བྱ་བ།.doc",
-    "0-INBOX/raw-data/Commentaries/རྒྱ་ཡིག",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
@@ -229,14 +238,6 @@
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md"
+    "4-SYSTEM/Skills/section-summary-combined/SKILL.md"
   ]
 }
