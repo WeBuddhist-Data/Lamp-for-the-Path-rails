@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded.md",
+                "file": "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded"
+              "title": "ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 247.39184951782227
+    "width": 303.57162857055664
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -202,42 +202,43 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "27b954d2924a78c9",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC Tree.md",
-    "0-INBOX/temp/TX-gaton/rceRs3Gn",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། transclusion notes.md",
-    "0-INBOX/temp/TX-gaton/notes.pl",
-    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན། དུམ་བུ།.md",
+    "0-INBOX/temp/TOC-marnying/win.pl",
+    "0-INBOX/temp/TOC-marnying/scan3.txt",
+    "0-INBOX/temp/TOC-marnying/scan3.pl",
+    "0-INBOX/temp/TOC-marnying/VBQC5lxq",
+    "0-INBOX/temp/TOC-marnying/scan2.txt",
+    "0-INBOX/temp/TOC-marnying/hits.txt",
+    "0-INBOX/temp/TOC-marnying/segs.txt",
+    "0-INBOX/temp/TOC-marnying/build.pl",
+    "0-INBOX/temp/TOC-marnying/scan2.pl",
+    "0-INBOX/temp/TOC-marnying/scan.pl",
+    "0-INBOX/temp/TOC-marnying/snapshot.md",
+    "0-INBOX/temp/TOC-marnying",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། transclusion notes.md",
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན། དུམ་བུ། རྣམ་གསལ།.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
+    "0-INBOX/temp/TX-namsal/root-snapshot.md",
+    "0-INBOX/temp/TX-namsal/comm-snapshot.md",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC Tree.md",
     "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།-transcluded.md",
-    "0-INBOX/temp/TX-gaton/build.pl",
-    "0-INBOX/temp/TX-gaton/show.pl",
-    "0-INBOX/temp/TX-gaton/quotes.txt",
-    "0-INBOX/temp/TX-gaton/find.pl",
-    "0-INBOX/temp/TX-gaton/lib.pl",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC notes.md",
+    "0-INBOX/temp/TOC-namsal/snapshot.md",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC Tree.md",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། transclusion notes.md",
+    "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན། དུམ་བུ།.md",
     "0-INBOX/temp/TX-gaton/root-snapshot.md",
     "0-INBOX/temp/TX-gaton/comm-snapshot.md",
-    "0-INBOX/temp/TX-gaton",
     "1-SOURCES/Text/ལམ་སྒྲོན།.md",
     "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC notes.md",
-    "0-INBOX/temp/TOC-gaton/notes.pl",
-    "0-INBOX/temp/TOC-gaton/Iz9rrwzr",
     "0-INBOX/temp/TOC-gaton/snapshot.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
     "conflict-files-obsidian-git.md",
     "README.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།.md",
-    "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།.md",
-    "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ།.md",
-    "gemini-scribe/Prompts/example-expert.md",
-    "CLAUDE.md",
-    "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
-    "4-SYSTEM/Skills/verse-context/SKILL.md",
-    "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md"
+    "1-SOURCES/Commentaries/ལམ་སྒྲོན་དཀའ་འགྲེལ།.md"
   ]
 }
