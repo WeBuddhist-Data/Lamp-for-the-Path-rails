@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
+                "file": "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། TOC Tree.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded"
+              "title": "ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། TOC Tree"
             }
           }
         ]
@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -204,6 +203,14 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-marnying/quotes.txt",
+    "0-INBOX/temp/TX-marnying/root-snapshot.md",
+    "0-INBOX/temp/TX-marnying/comm-snapshot.md",
+    "0-INBOX/temp/TX-marnying/show.pl",
+    "0-INBOX/temp/TX-marnying/find.pl",
+    "0-INBOX/temp/TX-marnying/lib.pl",
+    "0-INBOX/temp/TX-marnying",
+    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/eugwKo64",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། TOC notes.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ།/ལམ་སྒྲོན་འགྲེལ་པ་མར་གྱི་ཉིང་ཁུ། TOC notes.md.tmp.9140.0a4aadb48dbc",
@@ -212,16 +219,10 @@
     "0-INBOX/temp/TOC-marnying/review.txt",
     "0-INBOX/temp/TOC-marnying/tO4A3KEI",
     "0-INBOX/temp/TOC-marnying/tree.txt",
-    "0-INBOX/temp/TOC-marnying/tree.src",
-    "0-INBOX/temp/TOC-marnying/win.pl",
-    "0-INBOX/temp/TOC-marnying/scan3.txt",
-    "0-INBOX/temp/TOC-marnying/scan3.pl",
-    "0-INBOX/temp/TOC-marnying/VBQC5lxq",
     "0-INBOX/temp/TOC-marnying/snapshot.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། transclusion notes.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན། དུམ་བུ། རྣམ་གསལ།.md",
-    "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།-transcluded.md",
     "0-INBOX/temp/TX-namsal/root-snapshot.md",
     "0-INBOX/temp/TX-namsal/comm-snapshot.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ།/ལམ་སྒྲོན་འགྲེལ་པ་རྣམ་གསལ། TOC Tree.md",
@@ -237,8 +238,6 @@
     "0-INBOX/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན། TOC notes.md",
     "0-INBOX/temp/TOC-gaton/snapshot.md",
     "1-SOURCES/Commentaries/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།.md",
-    "conflict-files-obsidian-git.md",
-    "README.md",
-    "1-SOURCES/Commentaries/ལམ་སྒྲོན་རྣམ་བཤད་དགའ་སྟོན།.md"
+    "conflict-files-obsidian-git.md"
   ]
 }
