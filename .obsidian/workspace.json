@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ། TOC Tree.md",
+                "file": "1-SOURCES/Text/ལམ་སྒྲོན།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ལམ་སྒྲོན་དཀའ་འགྲེལ། TOC Tree"
+              "title": "ལམ་སྒྲོན།"
             }
           }
         ]
@@ -201,12 +201,13 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "27b954d2924a78c9",
   "lastOpenFiles": [
+    "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ།-transcluded.md",
+    "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ། TOC Tree.md",
     "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ། transclusion notes.md",
     "0-INBOX/temp/TX-kagrel/chk.pl",
     "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན། དུམ་བུ། དཀའ་འགྲེལ།.md",
-    "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ།-transcluded.md",
     "0-INBOX/temp/TX-kagrel/l0hiSiFa",
     "0-INBOX/temp/TX-kagrel/build.pl",
     "0-INBOX/temp/TX-kagrel/mk.pl",
@@ -220,7 +221,6 @@
     "0-INBOX/temp/TX-kagrel",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།-transcluded.md",
     "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ། TOC notes.md",
-    "0-INBOX/ལམ་སྒྲོན་དཀའ་འགྲེལ།/ལམ་སྒྲོན་དཀའ་འགྲེལ། TOC Tree.md",
     "0-INBOX/temp/TOC-kagrel/snapshot.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། TOC Tree.md",
     "0-INBOX/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན།/ལམ་སྒྲོན་འགྲེལ་པ་མཆོད་སྤྲིན། transclusion notes.md",
